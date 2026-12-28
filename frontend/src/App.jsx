@@ -55,14 +55,15 @@ function App() {
   }, []);
 
   // Check backend connection
-  useEffect(() => {
-    fetch('http://https://ecommerce-backend-99ke.onrender.com/')
-      .then(response => response.text())
-      .then(data => setBackendMessage(data))
-      .catch(() => {
-        setBackendMessage('Backend connection failed');
-      });
-  }, []);
+
+useEffect(() => {
+  fetch('https://ecommerce-backend-99ke.onrender.com/')
+    .then(response => response.text())
+    .then(data => setBackendMessage(data))
+    .catch(() => {
+      setBackendMessage('Backend connection failed');
+    });
+}, []);
 
   // Product images
   const productImages = {
