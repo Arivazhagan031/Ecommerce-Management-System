@@ -17,7 +17,7 @@ function OrderHistory() {
 
     try {
         const response = await fetch(
-            `http://https://ecommerce-backend-99ke.onrender.com/api/orders/cancel/${orderId}`,
+            `https://ecommerce-backend-99ke.onrender.com/api/orders/cancel/${orderId}`,
             {
                 method: 'PUT',
                 headers: {
@@ -58,7 +58,7 @@ function OrderHistory() {
                 }
 
                 const response = await fetch(
-                    `http://https://ecommerce-backend-99ke.onrender.com/api/orders/user/${user.id}`
+                    `https://ecommerce-backend-99ke.onrender.com/api/orders/user/${user.id}`
                 );
 
                 if (!response.ok) {

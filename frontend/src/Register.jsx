@@ -19,7 +19,7 @@ function Register() {
 
     try {
       const response = await fetch(
-        'http://https://ecommerce-backend-99ke.onrender.com/api/users/register',
+        'https://ecommerce-backend-99ke.onrender.com/api/users/register',
         {
           method: 'POST',
           headers: {

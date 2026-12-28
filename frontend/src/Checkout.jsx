@@ -62,7 +62,7 @@ function Checkout({ cart, totalPrice, setCart }) {
       };
 
       const response = await fetch(
-        'http://https://ecommerce-backend-99ke.onrender.com/api/orders',
+        'https://ecommerce-backend-99ke.onrender.com/api/orders',
         {
           method: 'POST',
           headers: {
