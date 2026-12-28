@@ -37,7 +37,7 @@ function Payment() {
 
         try {
             const response = await fetch(
-                'http://localhost:5000/api/payments',
+                'http://https://ecommerce-backend-99ke.onrender.com/api/payments',
                 {
                     method: 'POST',
                     headers: {

@@ -11,7 +11,7 @@ function Login({ setLoggedInUser }) {
 
     try {
       const response = await fetch(
-        'http://localhost:5000/api/users/login',
+        'http://https://ecommerce-backend-99ke.onrender.com/api/users/login',
         {
           method: 'POST',
           headers: {

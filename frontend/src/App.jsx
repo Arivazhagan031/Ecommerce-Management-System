@@ -39,7 +39,7 @@ function App() {
 
   // Fetch products from database
   useEffect(() => {
-    fetch('http://localhost:5000/api/products')
+    fetch('http://https://ecommerce-backend-99ke.onrender.com/api/products')
       .then(response => {
         if (!response.ok) {
           throw new Error('Failed to fetch products');
@@ -56,7 +56,7 @@ function App() {
 
   // Check backend connection
   useEffect(() => {
-    fetch('http://localhost:5000/')
+    fetch('http://https://ecommerce-backend-99ke.onrender.com/')
       .then(response => response.text())
       .then(data => setBackendMessage(data))
       .catch(() => {
